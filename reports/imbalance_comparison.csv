@@ -1,0 +1,7 @@
+setup,recall,precision,f1,roc_auc,pr_auc,pr_auc_std
+LightGBM + class weight,0.766,0.767,0.766,0.899,0.856,0.01
+LightGBM + SMOTE,0.722,0.812,0.764,0.9,0.855,0.011
+XGBoost + class weight,0.77,0.751,0.76,0.899,0.854,0.01
+XGBoost + SMOTE,0.725,0.811,0.765,0.902,0.859,0.01
+LogReg + class weight,0.79,0.735,0.761,0.901,0.853,0.008
+LogReg + SMOTE,0.783,0.743,0.762,0.901,0.852,0.008
