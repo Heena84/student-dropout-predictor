@@ -48,3 +48,10 @@ def build_preprocessor(features):
     )
     prep.set_output(transform="pandas")
     return prep
+
+def add_early_features(df):
+    out = df.copy()
+    enr1 = out["Curricular units 1st sem (enrolled)"]
+    out["sem1_pass_rate"] = np.where(
+        enr1 > 0, out["Curricular units 1st sem (approved)"] / enr1, 0)
+    return out
