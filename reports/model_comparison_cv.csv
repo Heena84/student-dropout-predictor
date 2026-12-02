@@ -1,0 +1,13 @@
+feature_set,model,recall,precision,f1,roc_auc,pr_auc,seconds
+Early warning,Dummy (baseline),0.0,0.0,0.0,0.5,0.321,0.471
+Early warning,Logistic Regression,0.79,0.735,0.761,0.901,0.853,0.544
+Early warning,Decision Tree,0.741,0.729,0.734,0.854,0.77,0.396
+Early warning,Random Forest,0.749,0.771,0.76,0.898,0.845,4.986
+Early warning,XGBoost,0.77,0.751,0.76,0.899,0.854,2.79
+Early warning,LightGBM,0.766,0.767,0.766,0.899,0.856,2.749
+Full,Dummy (baseline),0.0,0.0,0.0,0.5,0.321,0.35
+Full,Logistic Regression,0.808,0.758,0.782,0.918,0.877,0.585
+Full,Decision Tree,0.759,0.743,0.75,0.868,0.785,0.384
+Full,Random Forest,0.77,0.799,0.784,0.919,0.871,4.906
+Full,XGBoost,0.792,0.788,0.79,0.917,0.877,3.394
+Full,LightGBM,0.792,0.802,0.797,0.915,0.876,2.483
